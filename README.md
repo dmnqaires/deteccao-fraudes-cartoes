@@ -1,4 +1,3 @@
-Adiciona notebook de deteccao de fraude com saidas
 # Detecção de Fraude em Cartão de Crédito
 
 Projeto prático de Machine Learning para identificar transações fraudulentas em um cenário de forte desbalanceamento de classes.
